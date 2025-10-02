@@ -1,0 +1,7 @@
+# Ignore real database config
+config.php
+
+# Ignore other sensitive files
+*.env
+*.sql
+*.sql.gz
